@@ -8,4 +8,5 @@ When adding these images to the data saturday page the following URL's should be
 -- DevArt - https://raw.githubusercontent.com/warwickrudd/SponsorImages/main/Devart/Wordmark_Blue.png
 -- SnowFlake - https://raw.githubusercontent.com/warwickrudd/SponsorImages/main/SnowFlake/logo-snowflake-corp-rgb_clr.png
 -- Melissa - https://raw.githubusercontent.com/warwickrudd/SponsorImages/main/Melissa/Melissa_Logo__grey.png
+-- Nutanix - https://raw.githubusercontent.com/warwickrudd/SponsorImages/main/Nutanix/Nutanix-Logo-Charcoal-Gray-Digital.png
 
